@@ -71,10 +71,11 @@ class PipelineTest {
         log("Số mặt phẳng tìm được: ${a.planes.size}")
         a.planes.forEach { log("  mặt n=(%.2f,%.2f,%.2f) d=%.2f diện tích %.0f %s".format(it.normal[0], it.normal[1], it.normal[2], it.distanceMm, it.areaMm2, it.relations)) }
         flush("box")
-        assertEquals(60.0, d[0], 1.0); assertEquals(40.0, d[1], 1.0); assertEquals(20.0, d[2], 1.0)
+        assertEquals(60.0, d[0], 0.6); assertEquals(40.0, d[1], 0.6); assertEquals(20.0, d[2], 0.6)
         assertNotNull("mesh hộp phải kín", a.volumeMm3)
         assertEquals(48000.0, a.volumeMm3!!, 48000.0 * 0.03)
-        assertTrue("phải có ≥ 6 mặt phẳng", a.planes.size >= 6)
+        assertEquals("hộp phải có đúng 6 mặt phẳng", 6, a.planes.size)
+        assertTrue("phải có mặt X ±30", a.planes.any { abs(abs(it.normal[0]) - 1) < 0.01 && abs(abs(it.distanceMm) - 30) < 1 })
         // trục Z CAD = Y AR → AABB cao 20
         assertEquals(20.0, a.obb.maxMm[2] - a.obb.minMm[2], 1.0)
     }
@@ -93,6 +94,7 @@ class PipelineTest {
         log("Tấm 80×80×10 lỗ Ø20 → OBB %.1f × %.1f × %.1f".format(a.obb.dimensionsMm[0], a.obb.dimensionsMm[1], a.obb.dimensionsMm[2]))
         a.holes.forEach { log("  lỗ/trụ: Ø%.2f type=%s tâm=(%.1f,%.1f,%.1f) trục=(%.2f,%.2f,%.2f) rms=%.3f".format(it.diameterMm, it.type, it.centerMm[0], it.centerMm[1], it.centerMm[2], it.axis[0], it.axis[1], it.axis[2], it.rmsMm)) }
         flush("plate_hole")
+        assertEquals(80.0, a.obb.dimensionsMm[0], 1.5); assertEquals(80.0, a.obb.dimensionsMm[1], 1.5); assertEquals(10.0, a.obb.dimensionsMm[2], 1.0)
         val hole = a.holes.filter { it.type == "hole" }.minByOrNull { abs(it.diameterMm - 20.0) }
         assertNotNull("phải nhận ra lỗ", hole)
         assertEquals(20.0, hole!!.diameterMm, 1.0)
@@ -169,7 +171,7 @@ class PipelineTest {
         val m0 = MarchingCubes.extract(vol.tsdf, vol.weight, vol.n, vol.voxelSize, vol.origin, 1)
         val m1 = MeshOps.keepLargestComponents(m0, 0.05f)
         val m2 = MeshOps.removeBelowPlane(m1, -0.01f, 0.002f)
-        val m3 = MeshOps.smoothTaubin(m2, 4)
+        val m3 = MeshOps.smoothTaubin(m2, 1)
         val m4 = MeshOps.decimateClustering(m3, 0.003f)
         checkMeshValid(m1); checkMeshValid(m3); checkMeshValid(m4)
         fun bboxY(m: Mesh): Pair<Float, Float> { var a = 1f; var b = -1f; for (i in 0 until m.vertexCount) { a = min(a, m.vertices[i * 3 + 1]); b = max(b, m.vertices[i * 3 + 1]) }; return a to b }
@@ -180,7 +182,7 @@ class PipelineTest {
         assertTrue("phải bỏ được mảnh vụn", m1.triangleCount < m0.triangleCount)
         assertTrue("cắt đáy phải bớt tam giác", m2.triangleCount < m1.triangleCount)
         assertTrue("giảm lưới phải bớt ≥ 50%", m4.triangleCount < m3.triangleCount / 2)
-        assertEquals(40.0, ((y3 - y2) * 1000).toDouble(), 1.5)
+        assertEquals(40.0, ((y3 - y2) * 1000).toDouble(), 0.6)
     }
 
     // ---------- 5. Xuất file ----------

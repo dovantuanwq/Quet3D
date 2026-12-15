@@ -33,7 +33,7 @@ object ScanProcessor {
         m = MeshOps.removeBelowPlane(m, planeY, max(vol.voxelSize * 1.5f, 0.002f))
         m = MeshOps.keepLargestComponents(m, 0.05f)
         if (m.triangleCount == 0) throw IllegalStateException("Sau khi cắt mặt bàn không còn gì – vật quá thấp hoặc quét thiếu")
-        m = MeshOps.smoothTaubin(m, 4)
+        m = MeshOps.smoothTaubin(m, 1)
         MeshOps.computeNormals(m)
 
         progress("tô màu từ ${kfs.size} ảnh…")
