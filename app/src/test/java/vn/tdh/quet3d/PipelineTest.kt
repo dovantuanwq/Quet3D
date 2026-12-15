@@ -175,14 +175,15 @@ class PipelineTest {
         val m4 = MeshOps.decimateClustering(m3, 0.003f)
         checkMeshValid(m1); checkMeshValid(m3); checkMeshValid(m4)
         fun bboxY(m: Mesh): Pair<Float, Float> { var a = 1f; var b = -1f; for (i in 0 until m.vertexCount) { a = min(a, m.vertices[i * 3 + 1]); b = max(b, m.vertices[i * 3 + 1]) }; return a to b }
-        val (y0, y1) = bboxY(m1); val (y2, y3) = bboxY(m3)
+        val (y0, y1) = bboxY(m2); val (y2, y3) = bboxY(m3); val (yA, yB) = bboxY(m1)
         log("Tam giác: gốc ${m0.triangleCount} → bỏ vụn ${m1.triangleCount} → cắt đáy ${m2.triangleCount} → làm mịn ${m3.triangleCount} → giảm ${m4.triangleCount}")
-        log("Chiều cao trước làm mịn %.2f mm, sau %.2f mm (thật 40)".format((y1 - y0) * 1000, (y3 - y2) * 1000))
+        log("Cao gốc %.2f mm (thật 40); sau cắt đáy %.2f; sau làm mịn %.2f".format((yB - yA) * 1000, (y1 - y0) * 1000, (y3 - y2) * 1000))
         flush("meshops")
         assertTrue("phải bỏ được mảnh vụn", m1.triangleCount < m0.triangleCount)
         assertTrue("cắt đáy phải bớt tam giác", m2.triangleCount < m1.triangleCount)
         assertTrue("giảm lưới phải bớt ≥ 50%", m4.triangleCount < m3.triangleCount / 2)
-        assertEquals(40.0, ((y3 - y2) * 1000).toDouble(), 0.6)
+        assertEquals(40.0, ((yB - yA) * 1000).toDouble(), 0.6)
+        assertEquals("làm mịn không được làm co", ((y1 - y0) * 1000).toDouble(), ((y3 - y2) * 1000).toDouble(), 0.2)
     }
 
     // ---------- 5. Xuất file ----------
