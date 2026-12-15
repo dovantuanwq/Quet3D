@@ -158,8 +158,19 @@ class ScanActivity : Activity(), GLSurfaceView.Renderer {
                 s.configure(cfg)
                 session = s
             } catch (e: Exception) {
-                Toast.makeText(this, "Lỗi ARCore: ${e.message}", Toast.LENGTH_LONG).show()
-                finish(); return
+                val msg = when (e) {
+                    is com.google.ar.core.exceptions.UnavailableArcoreNotInstalledException,
+                    is com.google.ar.core.exceptions.UnavailableUserDeclinedInstallationException ->
+                        "Chưa cài \"Google Play Services for AR\". Tải APK tại github.com/google-ar/arcore-android-sdk/releases rồi cài."
+                    is com.google.ar.core.exceptions.UnavailableApkTooOldException ->
+                        "Bản \"Google Play Services for AR\" quá cũ – cài bản mới nhất từ GitHub google-ar."
+                    is com.google.ar.core.exceptions.UnavailableDeviceNotCompatibleException ->
+                        "ARCore báo máy không tương thích (thường do bản ROM Trung Quốc)."
+                    else -> "Lỗi ARCore: ${e.javaClass.simpleName}: ${e.message}"
+                }
+                android.app.AlertDialog.Builder(this).setTitle("Không khởi động được ARCore").setMessage(msg)
+                    .setPositiveButton("Đóng") { _, _ -> finish() }.setCancelable(false).show()
+                return
             }
         }
         try { session?.resume() } catch (e: Exception) {

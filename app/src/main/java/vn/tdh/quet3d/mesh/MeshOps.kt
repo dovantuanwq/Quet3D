@@ -18,6 +18,11 @@ object MeshOps {
         val v=m.vertices.copyOf(); val n=m.vertexCount
         if(n==0) return Mesh(v,m.indices.copyOf(),m.normals?.copyOf(),m.colors?.copyOf())
         val sum=FloatArray(v.size); val cnt=IntArray(n); val idx=m.indices
+        // khoá đỉnh nằm trên biên hở (cạnh chỉ thuộc 1 tam giác) để không bị co vào trong
+        val edgeCount=HashMap<Long,Int>(idx.size)
+        run { var t=0; while(t<idx.size){ for(k in 0..2){ val a=idx[t+k]; val b=idx[t+(k+1)%3]; val key=(minOf(a,b).toLong() shl 32) or (maxOf(a,b).toLong() and 0xffffffffL); edgeCount[key]=(edgeCount[key]?:0)+1 }; t+=3 } }
+        val locked=BooleanArray(n)
+        for((key,c) in edgeCount) if(c==1){ locked[(key ushr 32).toInt()]=true; locked[(key and 0xffffffffL).toInt()]=true }
         for(it in 0 until iterations) for(lambda in floatArrayOf(0.5f,-0.53f)) {
             java.util.Arrays.fill(sum,0f); java.util.Arrays.fill(cnt,0)
             var t=0
@@ -27,7 +32,7 @@ object MeshOps {
                     sum[b*3]+=v[a*3]; sum[b*3+1]+=v[a*3+1]; sum[b*3+2]+=v[a*3+2]; cnt[b]++ }
                 t+=3
             }
-            for(i in 0 until n){ val c=cnt[i]; if(c==0) continue; val q=i*3
+            for(i in 0 until n){ val c=cnt[i]; if(c==0||locked[i]) continue; val q=i*3
                 v[q]+=lambda*(sum[q]/c-v[q]); v[q+1]+=lambda*(sum[q+1]/c-v[q+1]); v[q+2]+=lambda*(sum[q+2]/c-v[q+2]) }
         }
         return Mesh(v,m.indices.copyOf(),null,m.colors?.copyOf()).also{computeNormals(it)}
