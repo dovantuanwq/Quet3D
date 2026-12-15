@@ -86,6 +86,7 @@ class ScanActivity : Activity(), GLSurfaceView.Renderer {
     @Volatile private var pendingTap: FloatArray? = null
     @Volatile private var trackingMsg = ""
     @Volatile private var planeFound = false
+    @Volatile private var autoStart = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -116,7 +117,7 @@ class ScanActivity : Activity(), GLSurfaceView.Renderer {
             setBackgroundColor(0x99000000.toInt()); setPadding(16, 16, 16, 48)
         }
         val btnCancel = Button(this).apply { text = "Huỷ"; setOnClickListener { cancelScan() } }
-        btnMain = Button(this).apply { text = "Bắt đầu"; isEnabled = false; setOnClickListener { toggleScan() } }
+        btnMain = Button(this).apply { text = "Bắt đầu"; setOnClickListener { toggleScan() } }
         btnDone = Button(this).apply { text = "Hoàn tất"; isEnabled = false; setOnClickListener { finishScan() } }
         val lp = LinearLayout.LayoutParams(0, -2, 1f).apply { setMargins(8, 0, 8, 0) }
         bar.addView(btnCancel, lp); bar.addView(btnMain, LinearLayout.LayoutParams(lp)); bar.addView(btnDone, LinearLayout.LayoutParams(lp))
@@ -254,6 +255,10 @@ class ScanActivity : Activity(), GLSurfaceView.Renderer {
             requestPreview()
         }
 
+        if (state == State.FIND_PLANE || state == State.READY) {
+            updatePointCloud(frame)
+            pointCloudBuf?.let { simple.draw(GLES20.GL_POINTS, it, pointCloudCount, vp, floatArrayOf(1f, 1f, 1f, 0.9f), 8f) }
+        }
         boxLines?.let { simple.draw(GLES20.GL_LINES, it, 24, vp, floatArrayOf(0.1f, 0.9f, 1f, 1f)) }
         previewPts?.let { simple.draw(GLES20.GL_POINTS, it, previewCount, vp, floatArrayOf(1f, 0.75f, 0.1f, 1f), 5f) }
         updateStatus()
@@ -262,19 +267,49 @@ class ScanActivity : Activity(), GLSurfaceView.Renderer {
     private fun handleTap(frame: Frame) {
         val tap = pendingTap ?: return
         pendingTap = null
-        for (hit in frame.hitTest(tap[0], tap[1])) {
-            val t = hit.trackable
-            if (t is Plane && t.isPoseInPolygon(hit.hitPose) && t.type == Plane.Type.HORIZONTAL_UPWARD_FACING) {
-                val p = hit.hitPose
-                planeY = p.ty()
-                val origin = floatArrayOf(p.tx() - boxSize / 2, planeY - 0.01f, p.tz() - boxSize / 2)
-                volume = TsdfVolume(res, boxSize, origin)
-                boxLines = GlUtil.floatBuffer(boxVertices(origin, boxSize))
-                state = State.READY
-                runOnUiThread { btnMain.isEnabled = true; btnMain.text = "Bắt đầu" }
-                return
-            }
+        val start = autoStart; autoStart = false
+        val hits = frame.hitTest(tap[0], tap[1])
+        // ưu tiên mặt phẳng ngang, sau đó bất kỳ điểm nào (điểm độ sâu, điểm đặc trưng)
+        val hit = hits.firstOrNull { val t = it.trackable; t is Plane && t.type == Plane.Type.HORIZONTAL_UPWARD_FACING && t.isPoseInPolygon(it.hitPose) }
+            ?: hits.firstOrNull()
+        val cx: Float; val cz: Float
+        if (hit != null) {
+            val p = hit.hitPose
+            planeY = p.ty(); cx = p.tx(); cz = p.tz()
+        } else if (start) {
+            // không chạm trúng gì: đặt hộp cách camera 30 cm theo hướng nhìn
+            val cp = frame.camera.pose
+            val f = cp.zAxis   // trục Z camera (hướng ra sau)
+            val px = cp.tx() - f[0] * 0.3f; val py = cp.ty() - f[1] * 0.3f; val pz = cp.tz() - f[2] * 0.3f
+            planeY = py - boxSize / 2; cx = px; cz = pz
+        } else {
+            runOnUiThread { Toast.makeText(this, "Chưa chạm trúng bề mặt – lia máy thêm cho có nhiều chấm trắng rồi chạm lại", Toast.LENGTH_SHORT).show() }
+            return
         }
+        val origin = floatArrayOf(cx - boxSize / 2, planeY - 0.01f, cz - boxSize / 2)
+        volume = TsdfVolume(res, boxSize, origin)
+        boxLines = GlUtil.floatBuffer(boxVertices(origin, boxSize))
+        if (start) {
+            state = State.SCANNING
+            runOnUiThread { btnMain.text = "Tạm dừng"; btnDone.isEnabled = true }
+        } else {
+            state = State.READY
+            runOnUiThread { btnMain.text = "Bắt đầu" }
+        }
+    }
+
+    private var pointCloudBuf: FloatBuffer? = null
+    private var pointCloudCount = 0
+    private fun updatePointCloud(frame: Frame) {
+        try {
+            frame.acquirePointCloud().use { pc ->
+                val src = pc.points
+                val n = src.remaining() / 4
+                val a = FloatArray(n * 3)
+                for (i in 0 until n) { a[i * 3] = src.get(i * 4); a[i * 3 + 1] = src.get(i * 4 + 1); a[i * 3 + 2] = src.get(i * 4 + 2) }
+                pointCloudBuf = GlUtil.floatBuffer(a); pointCloudCount = n
+            }
+        } catch (_: Exception) {}
     }
 
     private fun boxVertices(o: FloatArray, s: Float): FloatArray {
@@ -367,7 +402,7 @@ class ScanActivity : Activity(), GLSurfaceView.Renderer {
     private fun updateStatus() {
         val vol = volume
         val msg = when (state) {
-            State.FIND_PLANE -> (if (planeFound) "✓ Đã nhận mặt bàn. " else "") + "1) Đặt vật lên mặt bàn, lia máy chậm quanh bàn để nhận mặt phẳng.\n2) Chạm vào mặt bàn ngay dưới vật để đặt hộp quét ${(boxSize * 100).toInt()} cm."
+            State.FIND_PLANE -> (if (planeFound) "✓ Đã nhận mặt bàn. " else "") + "Đặt vật lên bàn, lia máy chậm cho hiện chấm trắng.\nChạm vào mặt bàn ngay dưới vật để đặt hộp ${(boxSize * 100).toInt()} cm – hoặc hướng vật vào giữa màn hình rồi bấm Bắt đầu."
             State.READY -> "Hộp quét đã đặt (chạm lại để dời). Bấm Bắt đầu rồi đi vòng quanh vật, cách 20–40 cm, quét cả phía trên."
             State.SCANNING -> "Đang quét: ${vol?.framesFused ?: 0} khung độ sâu, ${keyframes.size} ảnh màu.\nĐi chậm vòng quanh, nghiêng máy nhìn từ trên xuống và ngang thân vật."
             State.PAUSED -> "Tạm dừng. Bấm Tiếp tục hoặc Hoàn tất."
@@ -379,6 +414,7 @@ class ScanActivity : Activity(), GLSurfaceView.Renderer {
     // ---------------- Điều khiển ----------------
     private fun toggleScan() {
         when (state) {
+            State.FIND_PLANE -> { autoStart = true; pendingTap = floatArrayOf(viewW / 2f, viewH / 2f) }
             State.READY, State.PAUSED -> { state = State.SCANNING; btnMain.text = "Tạm dừng"; btnDone.isEnabled = true }
             State.SCANNING -> { state = State.PAUSED; btnMain.text = "Tiếp tục" }
             else -> {}
