@@ -1,0 +1,909 @@
+Initialized native services in: /home/runner/.gradle/native
+Initialized jansi services in: /home/runner/.gradle/native
+Received JVM installation metadata from '/usr/lib/jvm/temurin-17-jdk-amd64': {JAVA_HOME=/usr/lib/jvm/temurin-17-jdk-amd64, JAVA_VERSION=17.0.21.1, JAVA_VENDOR=Eclipse Adoptium, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=17.0.21.1+2, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.21.1+2, VM_VENDOR=Eclipse Adoptium, OS_ARCH=amd64}
+Checking if the launcher JVM can be re-used for build. To be re-used, the launcher JVM needs to match the parameters required for the build process: --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED -Xmx3g -Dfile.encoding=UTF-8 -Duser.country -Duser.language=en -Duser.variant
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.7/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Starting process 'Gradle build daemon'. Working directory: /home/runner/.gradle/daemon/8.7 Command: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED -Xmx3g -Dfile.encoding=UTF-8 -Duser.country -Duser.language=en -Duser.variant -cp /home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.7/lib/gradle-launcher-8.7.jar -javaagent:/home/runner/work/_temp/.gradle-actions/gradle-installations/installs/gradle-8.7/lib/agents/gradle-instrumentation-agent-8.7.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 8.7
+Successfully started process 'Gradle build daemon'
+An attempt to start the daemon took 2.086 secs.
+The client will now receive all logging from the daemon (pid: 2562). The daemon log file: /home/runner/.gradle/daemon/8.7/daemon-2562.out.log
+Closing daemon's stdin at end of input.
+The daemon will no longer process any standard input.
+Daemon will be stopped at the end of the build 
+Using 4 worker leases.
+Received JVM installation metadata from '/usr/lib/jvm/temurin-17-jdk-amd64': {JAVA_HOME=/usr/lib/jvm/temurin-17-jdk-amd64, JAVA_VERSION=17.0.21.1, JAVA_VENDOR=Eclipse Adoptium, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=17.0.21.1+2, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.21.1+2, VM_VENDOR=Eclipse Adoptium, OS_ARCH=amd64}
+Watching the file system is configured to be enabled if available
+Now considering [/home/runner/work/Quet3D/Quet3D] as hierarchies to watch
+File system watching is active
+Starting Build
+Settings evaluated using settings file '/home/runner/work/Quet3D/Quet3D/settings.gradle.kts'.
+Projects loaded. Root project using build file '/home/runner/work/Quet3D/Quet3D/build.gradle.kts'.
+Included projects: [root project 'Quet3D', project ':app']
+
+> Configure project :
+Evaluating root project 'Quet3D' using build file '/home/runner/work/Quet3D/Quet3D/build.gradle.kts'.
+Transforming gradle-8.5.2.jar (com.android.tools.build:gradle:8.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming gradle-settings-api-8.5.2.jar (com.android.tools.build:gradle-settings-api:8.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming lint-model-31.5.2.jar (com.android.tools.lint:lint-model:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming builder-8.5.2.jar (com.android.tools.build:builder:8.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming manifest-merger-31.5.2.jar (com.android.tools.build:manifest-merger:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming sdk-common-31.5.2.jar (com.android.tools:sdk-common:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming sdklib-31.5.2.jar (com.android.tools:sdklib:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming repository-31.5.2.jar (com.android.tools:repository:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming aaptcompiler-8.5.2.jar (com.android.tools.build:aaptcompiler:8.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming tracker-31.5.2.jar (com.android.tools.analytics-library:tracker:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming shared-31.5.2.jar (com.android.tools.analytics-library:shared:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming databinding-compiler-common-8.5.2.jar (androidx.databinding:databinding-compiler-common:8.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming android-test-plugin-host-emulator-control-proto-31.5.2.jar (com.android.tools.utp:android-test-plugin-host-emulator-control-proto:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming android-test-plugin-host-retention-proto-31.5.2.jar (com.android.tools.utp:android-test-plugin-host-retention-proto:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming builder-model-8.5.2.jar (com.android.tools.build:builder-model:8.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming gradle-api-8.5.2.jar (com.android.tools.build:gradle-api:8.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming builder-test-api-8.5.2.jar (com.android.tools.build:builder-test-api:8.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming ddmlib-31.5.2.jar (com.android.tools.ddms:ddmlib:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming layoutlib-api-31.5.2.jar (com.android.tools.layoutlib:layoutlib-api:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming dvlib-31.5.2.jar (com.android.tools:dvlib:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming common-31.5.2.jar (com.android.tools:common:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-stdlib-jdk8-1.9.20.jar (org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.20) with ExternalDependencyInstrumentingArtifactTransform
+Transforming jetifier-processor-1.0.0-beta10.jar (com.android.tools.build.jetifier:jetifier-processor:1.0.0-beta10) with ExternalDependencyInstrumentingArtifactTransform
+Transforming jetifier-core-1.0.0-beta10.jar (com.android.tools.build.jetifier:jetifier-core:1.0.0-beta10) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-reflect-1.9.22.jar (org.jetbrains.kotlin:kotlin-reflect:1.9.22) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-stdlib-jdk7-1.9.20.jar (org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.20) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-stdlib-1.9.22.jar (org.jetbrains.kotlin:kotlin-stdlib:1.9.22) with ExternalDependencyInstrumentingArtifactTransform
+Transforming annotations-13.0.jar (org.jetbrains:annotations:13.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-gradle-plugin-model-1.9.24.jar (org.jetbrains.kotlin:kotlin-gradle-plugin-model:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-gradle-plugin-api-1.9.24.jar (org.jetbrains.kotlin:kotlin-gradle-plugin-api:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-gradle-plugin-1.9.24-gradle82.jar (org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming bundletool-1.16.0.jar (com.android.tools.build:bundletool:1.16.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming aapt2-proto-8.5.2-11315950.jar (com.android.tools.build:aapt2-proto:8.5.2-11315950) with ExternalDependencyInstrumentingArtifactTransform
+Transforming crash-31.5.2.jar (com.android.tools.analytics-library:crash:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming lint-typedef-remover-31.5.2.jar (com.android.tools.lint:lint-typedef-remover:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming databinding-common-8.5.2.jar (androidx.databinding:databinding-common:8.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming baseLibrary-8.5.2.jar (com.android.databinding:baseLibrary:8.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming android-device-provider-ddmlib-proto-31.5.2.jar (com.android.tools.utp:android-device-provider-ddmlib-proto:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming android-device-provider-gradle-proto-31.5.2.jar (com.android.tools.utp:android-device-provider-gradle-proto:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming android-test-plugin-host-additional-test-output-proto-31.5.2.jar (com.android.tools.utp:android-test-plugin-host-additional-test-output-proto:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming android-test-plugin-host-coverage-proto-31.5.2.jar (com.android.tools.utp:android-test-plugin-host-coverage-proto:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming android-test-plugin-host-logcat-proto-31.5.2.jar (com.android.tools.utp:android-test-plugin-host-logcat-proto:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming android-test-plugin-host-apk-installer-proto-31.5.2.jar (com.android.tools.utp:android-test-plugin-host-apk-installer-proto:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming android-test-plugin-result-listener-gradle-proto-31.5.2.jar (com.android.tools.utp:android-test-plugin-result-listener-gradle-proto:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming transform-api-2.0.0-deprecated-use-gradle-api.jar (com.android.tools.build:transform-api:2.0.0-deprecated-use-gradle-api) with ExternalDependencyInstrumentingArtifactTransform
+Transforming httpmime-4.5.6.jar (org.apache.httpcomponents:httpmime:4.5.6) with ExternalDependencyInstrumentingArtifactTransform
+Transforming commons-io-2.13.0.jar (commons-io:commons-io:2.13.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming asm-commons-9.6.jar (org.ow2.asm:asm-commons:9.6) with ExternalDependencyInstrumentingArtifactTransform
+Transforming asm-util-9.6.jar (org.ow2.asm:asm-util:9.6) with ExternalDependencyInstrumentingArtifactTransform
+Transforming asm-analysis-9.6.jar (org.ow2.asm:asm-analysis:9.6) with ExternalDependencyInstrumentingArtifactTransform
+Transforming asm-tree-9.6.jar (org.ow2.asm:asm-tree:9.6) with ExternalDependencyInstrumentingArtifactTransform
+Transforming asm-9.6.jar (org.ow2.asm:asm:9.6) with ExternalDependencyInstrumentingArtifactTransform
+Transforming apkzlib-8.5.2.jar (com.android.tools.build:apkzlib:8.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming bcpkix-jdk18on-1.77.jar (org.bouncycastle:bcpkix-jdk18on:1.77) with ExternalDependencyInstrumentingArtifactTransform
+Transforming jaxb-runtime-2.3.2.jar (org.glassfish.jaxb:jaxb-runtime:2.3.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming jopt-simple-4.9.jar (net.sf.jopt-simple:jopt-simple:4.9) with ExternalDependencyInstrumentingArtifactTransform
+Transforming javapoet-1.10.0.jar (com.squareup:javapoet:1.10.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming protobuf-java-util-3.22.3.jar (com.google.protobuf:protobuf-java-util:3.22.3) with ExternalDependencyInstrumentingArtifactTransform
+Transforming grpc-protobuf-1.57.0.jar (io.grpc:grpc-protobuf:1.57.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming tink-1.7.0.jar (com.google.crypto.tink:tink:1.7.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming protos-31.5.2.jar (com.android.tools.analytics-library:protos:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming proto-google-common-protos-2.17.0.jar (com.google.api.grpc:proto-google-common-protos:2.17.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming protobuf-java-3.22.3.jar (com.google.protobuf:protobuf-java:3.22.3) with ExternalDependencyInstrumentingArtifactTransform
+Transforming grpc-netty-1.57.0.jar (io.grpc:grpc-netty:1.57.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming grpc-core-1.57.0.jar (io.grpc:grpc-core:1.57.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming gson-2.10.1.jar (com.google.code.gson:gson:2.10.1) with ExternalDependencyInstrumentingArtifactTransform
+Transforming grpc-stub-1.57.0.jar (io.grpc:grpc-stub:1.57.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming core-proto-0.0.9-alpha02.jar (com.google.testing.platform:core-proto:0.0.9-alpha02) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kxml2-2.3.0.jar (net.sf.kxml:kxml2:2.3.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming tensorflow-lite-metadata-0.1.0-rc2.jar (org.tensorflow:tensorflow-lite-metadata:0.1.0-rc2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming flatbuffers-java-1.12.0.jar (com.google.flatbuffers:flatbuffers-java:1.12.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-gradle-plugin-idea-proto-1.9.24.jar (org.jetbrains.kotlin:kotlin-gradle-plugin-idea-proto:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-gradle-plugin-idea-1.9.24.jar (org.jetbrains.kotlin:kotlin-gradle-plugin-idea:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-klib-commonizer-api-1.9.24.jar (org.jetbrains.kotlin:kotlin-klib-commonizer-api:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-native-utils-1.9.24.jar (org.jetbrains.kotlin:kotlin-native-utils:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-util-klib-1.9.24.jar (org.jetbrains.kotlin:kotlin-util-klib:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-build-tools-api-1.9.24.jar (org.jetbrains.kotlin:kotlin-build-tools-api:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-android-extensions-1.9.24.jar (org.jetbrains.kotlin:kotlin-android-extensions:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-compiler-runner-1.9.24.jar (org.jetbrains.kotlin:kotlin-compiler-runner:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-compiler-embeddable-1.9.24.jar (org.jetbrains.kotlin:kotlin-compiler-embeddable:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-scripting-compiler-embeddable-1.9.24.jar (org.jetbrains.kotlin:kotlin-scripting-compiler-embeddable:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-scripting-compiler-impl-embeddable-1.9.24.jar (org.jetbrains.kotlin:kotlin-scripting-compiler-impl-embeddable:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming jimfs-1.1.jar (com.google.jimfs:jimfs:1.1) with ExternalDependencyInstrumentingArtifactTransform
+Transforming grpc-context-1.57.0.jar (io.grpc:grpc-context:1.57.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming grpc-protobuf-lite-1.57.0.jar (io.grpc:grpc-protobuf-lite:1.57.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming grpc-api-1.57.0.jar (io.grpc:grpc-api:1.57.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming guava-32.0.1-jre.jar (com.google.guava:guava:32.0.1-jre) with ExternalDependencyInstrumentingArtifactTransform
+Transforming dagger-2.28.3.jar (com.google.dagger:dagger:2.28.3) with ExternalDependencyInstrumentingArtifactTransform
+Transforming javax.inject-1.jar (javax.inject:javax.inject:1) with ExternalDependencyInstrumentingArtifactTransform
+Transforming bcutil-jdk18on-1.77.jar (org.bouncycastle:bcutil-jdk18on:1.77) with ExternalDependencyInstrumentingArtifactTransform
+Transforming bcprov-jdk18on-1.77.jar (org.bouncycastle:bcprov-jdk18on:1.77) with ExternalDependencyInstrumentingArtifactTransform
+Transforming trove4j-1.0.20200330.jar (org.jetbrains.intellij.deps:trove4j:1.0.20200330) with ExternalDependencyInstrumentingArtifactTransform
+Transforming commons-compress-1.21.jar (org.apache.commons:commons-compress:1.21) with ExternalDependencyInstrumentingArtifactTransform
+Transforming httpclient-4.5.14.jar (org.apache.httpcomponents:httpclient:4.5.14) with ExternalDependencyInstrumentingArtifactTransform
+Transforming httpcore-4.4.16.jar (org.apache.httpcomponents:httpcore:4.4.16) with ExternalDependencyInstrumentingArtifactTransform
+Transforming javax.activation-1.2.0.jar (com.sun.activation:javax.activation:1.2.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming signflinger-8.5.2.jar (com.android:signflinger:8.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming zipflinger-8.5.2.jar (com.android:zipflinger:8.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming annotations-31.5.2.jar (com.android.tools:annotations:31.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming jna-platform-5.6.0.jar (net.java.dev.jna:jna-platform:5.6.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming juniversalchardet-1.0.3.jar (com.googlecode.juniversalchardet:juniversalchardet:1.0.3) with ExternalDependencyInstrumentingArtifactTransform
+Transforming javax.annotation-api-1.3.2.jar (javax.annotation:javax.annotation-api:1.3.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming stax-ex-1.8.1.jar (org.jvnet.staxex:stax-ex:1.8.1) with ExternalDependencyInstrumentingArtifactTransform
+Transforming jakarta.xml.bind-api-2.3.2.jar (jakarta.xml.bind:jakarta.xml.bind-api:2.3.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming txw2-2.3.2.jar (org.glassfish.jaxb:txw2:2.3.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming istack-commons-runtime-3.0.8.jar (com.sun.istack:istack-commons-runtime:3.0.8) with ExternalDependencyInstrumentingArtifactTransform
+Transforming FastInfoset-1.2.16.jar (com.sun.xml.fastinfoset:FastInfoset:1.2.16) with ExternalDependencyInstrumentingArtifactTransform
+Transforming jakarta.activation-api-1.2.1.jar (jakarta.activation:jakarta.activation-api:1.2.1) with ExternalDependencyInstrumentingArtifactTransform
+Transforming auto-value-annotations-1.6.2.jar (com.google.auto.value:auto-value-annotations:1.6.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming error_prone_annotations-2.18.0.jar (com.google.errorprone:error_prone_annotations:2.18.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming jose4j-0.9.5.jar (org.bitbucket.b_c:jose4j:0.9.5) with ExternalDependencyInstrumentingArtifactTransform
+Transforming slf4j-api-1.7.30.jar (org.slf4j:slf4j-api:1.7.30) with ExternalDependencyInstrumentingArtifactTransform
+Transforming jdom2-2.0.6.jar (org.jdom:jdom2:2.0.6) with ExternalDependencyInstrumentingArtifactTransform
+Transforming jsr305-3.0.2.jar (com.google.code.findbugs:jsr305:3.0.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming j2objc-annotations-2.8.jar (com.google.j2objc:j2objc-annotations:2.8) with ExternalDependencyInstrumentingArtifactTransform
+Transforming annotations-4.1.1.4.jar (com.google.android:annotations:4.1.1.4) with ExternalDependencyInstrumentingArtifactTransform
+Transforming animal-sniffer-annotations-1.23.jar (org.codehaus.mojo:animal-sniffer-annotations:1.23) with ExternalDependencyInstrumentingArtifactTransform
+Transforming perfmark-api-0.26.0.jar (io.perfmark:perfmark-api:0.26.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming netty-codec-http2-4.1.93.Final.jar (io.netty:netty-codec-http2:4.1.93.Final) with ExternalDependencyInstrumentingArtifactTransform
+Transforming netty-handler-proxy-4.1.93.Final.jar (io.netty:netty-handler-proxy:4.1.93.Final) with ExternalDependencyInstrumentingArtifactTransform
+Transforming netty-codec-http-4.1.93.Final.jar (io.netty:netty-codec-http:4.1.93.Final) with ExternalDependencyInstrumentingArtifactTransform
+Transforming netty-handler-4.1.93.Final.jar (io.netty:netty-handler:4.1.93.Final) with ExternalDependencyInstrumentingArtifactTransform
+Transforming netty-transport-native-unix-common-4.1.93.Final.jar (io.netty:netty-transport-native-unix-common:4.1.93.Final) with ExternalDependencyInstrumentingArtifactTransform
+Transforming checker-qual-3.33.0.jar (org.checkerframework:checker-qual:3.33.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming commons-codec-1.11.jar (commons-codec:commons-codec:1.11) with ExternalDependencyInstrumentingArtifactTransform
+Transforming apksig-8.5.2.jar (com.android.tools.build:apksig:8.5.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming javawriter-2.5.0.jar (com.squareup:javawriter:2.5.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-gradle-plugin-annotations-1.9.24.jar (org.jetbrains.kotlin:kotlin-gradle-plugin-annotations:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-project-model-1.9.24.jar (org.jetbrains.kotlin:kotlin-project-model:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-tooling-core-1.9.24.jar (org.jetbrains.kotlin:kotlin-tooling-core:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-util-io-1.9.24.jar (org.jetbrains.kotlin:kotlin-util-io:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-daemon-embeddable-1.9.24.jar (org.jetbrains.kotlin:kotlin-daemon-embeddable:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-daemon-client-1.9.24.jar (org.jetbrains.kotlin:kotlin-daemon-client:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlinx-coroutines-core-jvm-1.5.0.jar (org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.5.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-scripting-jvm-1.9.24.jar (org.jetbrains.kotlin:kotlin-scripting-jvm:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming kotlin-scripting-common-1.9.24.jar (org.jetbrains.kotlin:kotlin-scripting-common:1.9.24) with ExternalDependencyInstrumentingArtifactTransform
+Transforming failureaccess-1.0.1.jar (com.google.guava:failureaccess:1.0.1) with ExternalDependencyInstrumentingArtifactTransform
+Transforming listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar (com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava) with ExternalDependencyInstrumentingArtifactTransform
+Transforming commons-logging-1.2.jar (commons-logging:commons-logging:1.2) with ExternalDependencyInstrumentingArtifactTransform
+Transforming jna-5.6.0.jar (net.java.dev.jna:jna:5.6.0) with ExternalDependencyInstrumentingArtifactTransform
+Transforming netty-codec-socks-4.1.93.Final.jar (io.netty:netty-codec-socks:4.1.93.Final) with ExternalDependencyInstrumentingArtifactTransform
+Transforming netty-codec-4.1.93.Final.jar (io.netty:netty-codec:4.1.93.Final) with ExternalDependencyInstrumentingArtifactTransform
+Transforming netty-transport-4.1.93.Final.jar (io.netty:netty-transport:4.1.93.Final) with ExternalDependencyInstrumentingArtifactTransform
+Transforming netty-buffer-4.1.93.Final.jar (io.netty:netty-buffer:4.1.93.Final) with ExternalDependencyInstrumentingArtifactTransform
+Transforming netty-resolver-4.1.93.Final.jar (io.netty:netty-resolver:4.1.93.Final) with ExternalDependencyInstrumentingArtifactTransform
+Transforming netty-common-4.1.93.Final.jar (io.netty:netty-common:4.1.93.Final) with ExternalDependencyInstrumentingArtifactTransform
+
+> Configure project :app
+Evaluating project ':app' using build file '/home/runner/work/Quet3D/Quet3D/app/build.gradle.kts'.
+Using default execution profile
+Using Kotlin Gradle Plugin gradle82 variant
+All projects evaluated.
+Task path ':app:testReleaseUnitTest' matched project ':app'
+Task name matched 'testReleaseUnitTest'
+Selected primary task 'testReleaseUnitTest' from project :app
+Tasks to be executed: [task ':app:buildKotlinToolingMetadata', task ':app:checkKotlinGradlePluginConfigurationErrors', task ':app:preBuild', task ':app:preReleaseBuild', task ':app:checkReleaseAarMetadata', task ':app:generateReleaseResValues', task ':app:mapReleaseSourceSetPaths', task ':app:generateReleaseResources', task ':app:mergeReleaseResources', task ':app:packageReleaseResources', task ':app:parseReleaseLocalResources', task ':app:createReleaseCompatibleScreenManifests', task ':app:extractDeepLinksRelease', task ':app:processReleaseMainManifest', task ':app:processReleaseManifest', task ':app:processReleaseManifestForPackage', task ':app:processReleaseResources', task ':app:compileReleaseKotlin', task ':app:javaPreCompileRelease', task ':app:compileReleaseJavaWithJavac', task ':app:bundleReleaseClassesToRuntimeJar', task ':app:bundleReleaseClassesToCompileJar', task ':app:compileReleaseUnitTestKotlin', task ':app:preReleaseUnitTestBuild', task ':app:javaPreCompileReleaseUnitTest', task ':app:compileReleaseUnitTestJavaWithJavac', task ':app:processReleaseJavaRes', task ':app:processReleaseUnitTestJavaRes', task ':app:testReleaseUnitTest']
+Tasks that were excluded: []
+Resolve mutations for :app:buildKotlinToolingMetadata (Thread[Execution worker,5,main]) started.
+:app:buildKotlinToolingMetadata (Thread[Execution worker,5,main]) started.
+
+> Task :app:buildKotlinToolingMetadata
+Caching disabled for task ':app:buildKotlinToolingMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:buildKotlinToolingMetadata' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker,5,main]) started.
+:app:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker,5,main]) started.
+
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+Caching disabled for task ':app:checkKotlinGradlePluginConfigurationErrors' because:
+  Build cache is disabled
+Task ':app:checkKotlinGradlePluginConfigurationErrors' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+Resolve mutations for :app:preBuild (Thread[Execution worker,5,main]) started.
+:app:preBuild (Thread[Execution worker,5,main]) started.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preReleaseBuild (Thread[Execution worker,5,main]) started.
+:app:preReleaseBuild (Thread[Execution worker,5,main]) started.
+
+> Task :app:preReleaseBuild UP-TO-DATE
+Skipping task ':app:preReleaseBuild' as it has no actions.
+Resolve mutations for :app:checkReleaseAarMetadata (Thread[Execution worker,5,main]) started.
+:app:checkReleaseAarMetadata (Thread[included builds,5,main]) started.
+Resolve mutations for :app:generateReleaseResValues (Thread[Execution worker,5,main]) started.
+:app:generateReleaseResValues (Thread[Execution worker,5,main]) started.
+
+> Task :app:generateReleaseResValues
+Caching disabled for task ':app:generateReleaseResValues' because:
+  Build cache is disabled
+Task ':app:generateReleaseResValues' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:mapReleaseSourceSetPaths (Thread[Execution worker Thread 3,5,main]) started.
+:app:mapReleaseSourceSetPaths (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:checkReleaseAarMetadata
+Transforming core-1.44.0.aar (com.google.ar:core:1.44.0) with ExtractAarTransform
+Transforming core-1.44.0.aar (com.google.ar:core:1.44.0) with AarTransform
+Caching disabled for task ':app:checkReleaseAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:checkReleaseAarMetadata' is not up-to-date because:
+  No history is available.
+
+> Task :app:mapReleaseSourceSetPaths
+Transforming core-1.44.0.aar (com.google.ar:core:1.44.0) with ExtractAarTransform
+Transforming core-1.44.0.aar (com.google.ar:core:1.44.0) with AarTransform
+Caching disabled for task ':app:mapReleaseSourceSetPaths' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:mapReleaseSourceSetPaths' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:generateReleaseResources (Thread[included builds,5,main]) started.
+:app:generateReleaseResources (Thread[included builds,5,main]) started.
+
+> Task :app:generateReleaseResources
+Caching disabled for task ':app:generateReleaseResources' because:
+  Build cache is disabled
+Task ':app:generateReleaseResources' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:mergeReleaseResources (Thread[included builds,5,main]) started.
+:app:mergeReleaseResources (Thread[included builds,5,main]) started.
+Resolve mutations for :app:packageReleaseResources (Thread[Execution worker Thread 2,5,main]) started.
+:app:packageReleaseResources (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:packageReleaseResources
+Caching disabled for task ':app:packageReleaseResources' because:
+  Build cache is disabled
+Task ':app:packageReleaseResources' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':app:packageReleaseResources'.
+[MergeResources] Inputs are non-incremental full task action.
+Resolve mutations for :app:parseReleaseLocalResources (Thread[Execution worker Thread 2,5,main]) started.
+:app:parseReleaseLocalResources (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :app:createReleaseCompatibleScreenManifests (Thread[Execution worker Thread 3,5,main]) started.
+:app:createReleaseCompatibleScreenManifests (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:createReleaseCompatibleScreenManifests
+Caching disabled for task ':app:createReleaseCompatibleScreenManifests' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:createReleaseCompatibleScreenManifests' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:extractDeepLinksRelease (Thread[Execution worker Thread 3,5,main]) started.
+:app:extractDeepLinksRelease (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:extractDeepLinksRelease
+Caching disabled for task ':app:extractDeepLinksRelease' because:
+  Build cache is disabled
+Task ':app:extractDeepLinksRelease' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:processReleaseMainManifest (Thread[Execution worker,5,main]) started.
+:app:processReleaseMainManifest (Thread[Execution worker,5,main]) started.
+
+> Task :app:mergeReleaseResources
+Caching disabled for task ':app:mergeReleaseResources' because:
+  Build cache is disabled
+Task ':app:mergeReleaseResources' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':app:mergeReleaseResources'.
+[MergeResources] Inputs are non-incremental full task action.
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-pt/values-pt.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-pt_values-pt.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values/values.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values_values.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-hi/values-hi.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-hi_values-hi.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-fil/values-fil.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-fil_values-fil.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-gsw/values-gsw.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-gsw_values-gsw.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-hr/values-hr.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-hr_values-hr.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-hy/values-hy.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-hy_values-hy.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-ar-rEG/values-ar-rEG.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-ar-rEG_values-ar-rEG.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rDO/values-es-rDO.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rDO_values-es-rDO.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-af/values-af.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-af_values-af.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-zh-rHK/values-zh-rHK.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-zh-rHK_values-zh-rHK.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-in/values-in.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-in_values-in.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-iw/values-iw.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-iw_values-iw.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-it/values-it.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-it_values-it.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rUS/values-es-rUS.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rUS_values-es-rUS.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-am/values-am.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-am_values-am.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-b+sr+Latn/values-b+sr+Latn.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-b+sr+Latn_values-b+sr+Latn.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-ja/values-ja.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-ja_values-ja.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rUY/values-es-rUY.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rUY_values-es-rUY.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rMX/values-es-rMX.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rMX_values-es-rMX.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-az/values-az.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-az_values-az.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-zu/values-zu.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-zu_values-zu.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-ru/values-ru.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-ru_values-ru.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rAR/values-es-rAR.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rAR_values-es-rAR.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-ro/values-ro.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-ro_values-ro.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-bg/values-bg.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-bg_values-bg.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-en-rCA/values-en-rCA.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-en-rCA_values-en-rCA.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-bn/values-bn.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-bn_values-bn.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-be/values-be.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-be_values-be.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-bs/values-bs.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-bs_values-bs.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-sl/values-sl.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-sl_values-sl.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-ka/values-ka.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-ka_values-ka.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-sr/values-sr.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-sr_values-sr.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-sk/values-sk.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-sk_values-sk.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-sq/values-sq.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-sq_values-sq.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-sv/values-sv.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-sv_values-sv.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-km/values-km.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-km_values-km.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-en-rSG/values-en-rSG.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-en-rSG_values-en-rSG.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-ko/values-ko.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-ko_values-ko.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-kn/values-kn.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-kn_values-kn.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-ta/values-ta.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-ta_values-ta.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-te/values-te.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-te_values-te.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-pt-rBR/values-pt-rBR.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-pt-rBR_values-pt-rBR.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rBO/values-es-rBO.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rBO_values-es-rBO.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-th/values-th.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-th_values-th.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-da/values-da.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-da_values-da.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-tl/values-tl.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-tl_values-tl.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-de/values-de.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-de_values-de.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-en-rAU/values-en-rAU.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-en-rAU_values-en-rAU.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-cs/values-cs.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-cs_values-cs.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rCL/values-es-rCL.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rCL_values-es-rCL.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rGT/values-es-rGT.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rGT_values-es-rGT.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-en-rZA/values-en-rZA.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-en-rZA_values-en-rZA.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rPE/values-es-rPE.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rPE_values-es-rPE.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-de-rAT/values-de-rAT.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-de-rAT_values-de-rAT.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-tr/values-tr.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-tr_values-tr.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-lo/values-lo.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-lo_values-lo.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-ur/values-ur.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-ur_values-ur.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-en-rIE/values-en-rIE.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-en-rIE_values-en-rIE.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-mn/values-mn.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-mn_values-mn.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-mk/values-mk.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-mk_values-mk.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-fr-rCA/values-fr-rCA.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-fr-rCA_values-fr-rCA.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-lv/values-lv.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-lv_values-lv.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-uk/values-uk.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-uk_values-uk.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-zh-rTW/values-zh-rTW.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-zh-rTW_values-zh-rTW.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-ms/values-ms.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-ms_values-ms.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rHN/values-es-rHN.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rHN_values-es-rHN.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es/values-es.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es_values-es.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-mo/values-mo.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-mo_values-mo.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-el/values-el.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-el_values-el.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-nb/values-nb.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-nb_values-nb.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-eu/values-eu.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-eu_values-eu.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-nl/values-nl.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-nl_values-nl.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-fa/values-fa.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-fa_values-fa.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-en-rXC/values-en-rXC.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-en-rXC_values-en-rXC.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-no/values-no.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-no_values-no.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-et/values-et.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-et_values-et.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-en-rGB/values-en-rGB.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-en-rGB_values-en-rGB.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-ne/values-ne.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-ne_values-ne.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rNI/values-es-rNI.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rNI_values-es-rNI.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-pa/values-pa.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-pa_values-pa.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-zh-rCN/values-zh-rCN.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-zh-rCN_values-zh-rCN.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-b+es+419/values-b+es+419.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-b+es+419_values-b+es+419.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-he/values-he.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-he_values-he.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rVE/values-es-rVE.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rVE_values-es-rVE.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-gl/values-gl.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-gl_values-gl.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-pl/values-pl.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-pl_values-pl.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rCR/values-es-rCR.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rCR_values-es-rCR.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-hu/values-hu.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-hu_values-hu.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-id/values-id.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-id_values-id.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-is/values-is.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-is_values-is.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-zh/values-zh.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-zh_values-zh.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rEC/values-es-rEC.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rEC_values-es-rEC.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-pt-rPT/values-pt-rPT.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-pt-rPT_values-pt-rPT.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-de-rCH/values-de-rCH.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-de-rCH_values-de-rCH.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-ar-rSA/values-ar-rSA.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-ar-rSA_values-ar-rSA.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-si/values-si.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-si_values-si.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-ca/values-ca.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-ca_values-ca.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-kk/values-kk.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-kk_values-kk.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-sw/values-sw.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-sw_values-sw.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-ky/values-ky.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-ky_values-ky.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rSV/values-es-rSV.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rSV_values-es-rSV.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rCO/values-es-rCO.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rCO_values-es-rCO.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rPA/values-es-rPA.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rPA_values-es-rPA.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-lt/values-lt.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-lt_values-lt.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rPR/values-es-rPR.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rPR_values-es-rPR.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-es-rPY/values-es-rPY.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-es-rPY_values-es-rPY.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-ml/values-ml.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-ml_values-ml.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-uz/values-uz.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-uz_values-uz.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-my/values-my.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-my_values-my.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-vi/values-vi.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-vi_values-vi.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-fr-rCH/values-fr-rCH.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-fr-rCH_values-fr-rCH.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-fi/values-fi.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-fi_values-fi.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-fr/values-fr.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-fr_values-fr.arsc.flat
+Compiling XML table /home/runner/work/Quet3D/Quet3D/app/build/intermediates/incremental/release/mergeReleaseResources/merged.dir/values-gu/values-gu.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/values-gu_values-gu.arsc.flat
+Compiling xml file /home/runner/work/Quet3D/Quet3D/app/src/main/res/drawable/ic_app.xml to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_res/release/mergeReleaseResources/drawable_ic_app.xml.flat
+
+> Task :app:parseReleaseLocalResources
+Transforming android.jar with PlatformAttrTransform
+Transforming android.jar with PlatformAttrTransform
+Caching disabled for task ':app:parseReleaseLocalResources' because:
+  Build cache is disabled
+Task ':app:parseReleaseLocalResources' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':app:parseReleaseLocalResources'.
+Transforming android.jar with PlatformAttrTransform
+
+> Task :app:processReleaseMainManifest
+Transforming core-1.44.0.aar (com.google.ar:core:1.44.0) with ExtractAarTransform
+Transforming core-1.44.0.aar (com.google.ar:core:1.44.0) with AarTransform
+Transforming core-1.44.0.aar (com.google.ar:core:1.44.0) with ExtractAarTransform
+Transforming core-1.44.0.aar (com.google.ar:core:1.44.0) with AarTransform
+Caching disabled for task ':app:processReleaseMainManifest' because:
+  Build cache is disabled
+Task ':app:processReleaseMainManifest' is not up-to-date because:
+  No history is available.
+Loading library manifest /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml
+Merging main manifest /home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml
+
+Merging library manifest /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml
+Merging manifest with lower [com.google.ar:core:1.44.0] AndroidManifest.xml:8:1-45:12
+uses-sdk defined in both files...
+Merging uses-sdk with lower [com.google.ar:core:1.44.0] AndroidManifest.xml:16:5-18:41
+Adopted [queries: null]
+application defined in both files...
+Merging application with lower [com.google.ar:core:1.44.0] AndroidManifest.xml:29:5-43:19
+Adopted [meta-data: null]
+Adopted [activity: null]
+Merging result: SUCCESS
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="vn.tdh.quet3d"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.CAMERA" />
+11-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:4:5-65
+11-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:4:22-62
+12
+13    <uses-feature
+13-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:5:5-87
+14        android:name="android.hardware.camera.ar"
+14-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:5:19-60
+15        android:required="true" />
+15-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:5:61-84
+16    <uses-feature
+16-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:6:5-78
+17        android:glEsVersion="0x00030000"
+17-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:6:19-51
+18        android:required="true" />
+18-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:6:52-75
+19
+20    <queries>
+20-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:20:5-27:15
+21        <package android:name="com.google.ar.core" />
+21-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:21:9-54
+21-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:21:18-51
+22        <package android:name="com.android.vending" />
+22-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:22:9-55
+22-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:22:18-52
+23
+24        <intent>
+24-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:24:9-26:18
+25            <action android:name="com.google.android.play.core.install.BIND_INSTALL_SERVICE" />
+25-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:25:13-96
+25-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:25:21-93
+26        </intent>
+27    </queries>
+28
+29    <application
+29-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:8:5-28:19
+30        android:allowBackup="false"
+30-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:12:9-36
+31        android:extractNativeLibs="false"
+32        android:icon="@drawable/ic_app"
+32-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:10:9-40
+33        android:label="Quét 3D"
+33-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:9:9-32
+34        android:largeHeap="true"
+34-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:13:9-33
+35        android:theme="@android:style/Theme.Material.NoActionBar" >
+35-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:11:9-66
+36        <meta-data
+36-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:15:9-81
+37            android:name="com.google.ar.core"
+37-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:15:20-53
+38            android:value="required" />
+38-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:15:54-78
+39
+40        <activity
+40-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:17:9-23:20
+41            android:name="vn.tdh.quet3d.MainActivity"
+41-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:17:19-47
+42            android:exported="true"
+42-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:17:48-71
+43            android:screenOrientation="portrait" >
+43-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:18:13-49
+44            <intent-filter>
+44-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:19:13-22:29
+45                <action android:name="android.intent.action.MAIN" />
+45-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:20:17-69
+45-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:20:25-66
+46
+47                <category android:name="android.intent.category.LAUNCHER" />
+47-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:21:17-77
+47-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:21:27-74
+48            </intent-filter>
+49        </activity>
+50        <activity
+50-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:24:9-26:77
+51            android:name="vn.tdh.quet3d.ScanActivity"
+51-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:24:19-47
+52            android:configChanges="orientation|screenSize|keyboardHidden"
+52-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:26:13-74
+53            android:exported="false"
+53-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:24:48-72
+54            android:screenOrientation="portrait" />
+54-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:25:13-49
+55        <activity
+55-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:27:9-77
+56            android:name="vn.tdh.quet3d.ViewerActivity"
+56-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:27:19-49
+57            android:exported="false" />
+57-->/home/runner/work/Quet3D/Quet3D/app/src/main/AndroidManifest.xml:27:50-74
+58        <!-- The minimal version code of ARCore APK required for an app using this SDK. -->
+59        <meta-data
+59-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:32:9-34:41
+60            android:name="com.google.ar.core.min_apk_version"
+60-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:33:13-62
+61            android:value="240920000" /> <!-- This activity is critical for installing ARCore when it is not already present. -->
+61-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:34:13-38
+62        <activity
+62-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:36:9-42:80
+63            android:name="com.google.ar.core.InstallActivity"
+63-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:37:13-62
+64            android:configChanges="keyboardHidden|orientation|screenSize"
+64-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:38:13-74
+65            android:excludeFromRecents="true"
+65-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:39:13-46
+66            android:exported="false"
+66-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:40:13-37
+67            android:launchMode="singleTop"
+67-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:41:13-43
+68            android:theme="@android:style/Theme.Material.Light.Dialog.Alert" />
+68-->[com.google.ar:core:1.44.0] /home/runner/.gradle/caches/transforms-4/78dfe796acbd7c7134a2a347807e05c4/transformed/core-1.44.0/AndroidManifest.xml:42:13-77
+69    </application>
+70
+71</manifest>
+
+Merged manifest saved to /home/runner/work/Quet3D/Quet3D/app/build/intermediates/merged_manifest/release/processReleaseMainManifest/AndroidManifest.xml
+Resolve mutations for :app:processReleaseManifest (Thread[Execution worker,5,main]) started.
+:app:processReleaseManifest (Thread[Execution worker,5,main]) started.
+
+> Task :app:processReleaseManifest
+Caching disabled for task ':app:processReleaseManifest' because:
+  Build cache is disabled
+Task ':app:processReleaseManifest' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:processReleaseManifestForPackage (Thread[Execution worker,5,main]) started.
+:app:processReleaseManifestForPackage (Thread[Execution worker,5,main]) started.
+Resolve mutations for :app:javaPreCompileRelease (Thread[Execution worker Thread 2,5,main]) started.
+:app:javaPreCompileRelease (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:processReleaseManifestForPackage
+Custom actions are attached to task ':app:processReleaseManifestForPackage'.
+Caching disabled for task ':app:processReleaseManifestForPackage' because:
+  Build cache is disabled
+Task ':app:processReleaseManifestForPackage' is not up-to-date because:
+  No history is available.
+Resolve mutations for :app:processReleaseResources (Thread[included builds,5,main]) started.
+
+> Task :app:javaPreCompileRelease
+Caching disabled for task ':app:javaPreCompileRelease' because:
+  Build cache is disabled
+Task ':app:javaPreCompileRelease' is not up-to-date because:
+  No history is available.
+:app:processReleaseResources (Thread[included builds,5,main]) started.
+Resolve mutations for :app:preReleaseUnitTestBuild (Thread[Execution worker,5,main]) started.
+:app:preReleaseUnitTestBuild (Thread[Execution worker,5,main]) started.
+
+> Task :app:preReleaseUnitTestBuild UP-TO-DATE
+Skipping task ':app:preReleaseUnitTestBuild' as it has no actions.
+Resolve mutations for :app:javaPreCompileReleaseUnitTest (Thread[Execution worker,5,main]) started.
+:app:javaPreCompileReleaseUnitTest (Thread[Execution worker,5,main]) started.
+
+> Task :app:javaPreCompileReleaseUnitTest
+Caching disabled for task ':app:javaPreCompileReleaseUnitTest' because:
+  Build cache is disabled
+Task ':app:javaPreCompileReleaseUnitTest' is not up-to-date because:
+  No history is available.
+
+> Task :app:processReleaseResources
+Transforming aapt2-8.5.2-11315950-linux.jar (com.android.tools.build:aapt2:8.5.2-11315950) with Aapt2Extractor
+Transforming core-1.44.0.aar (com.google.ar:core:1.44.0) with ExtractAarTransform
+Transforming core-1.44.0.aar (com.google.ar:core:1.44.0) with AarResourcesCompilerTransform
+Transforming core-1.44.0.aar (com.google.ar:core:1.44.0) with ExtractAarTransform
+Transforming core-1.44.0.aar (com.google.ar:core:1.44.0) with LibrarySymbolTableTransform
+Caching disabled for task ':app:processReleaseResources' because:
+  Build cache is disabled
+Task ':app:processReleaseResources' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':app:processReleaseResources'.
+AAPT2 aapt2-8.5.2-11315950-linux Daemon #0: starting
+Aapt output file /home/runner/work/Quet3D/Quet3D/app/build/intermediates/processed_res/release/processReleaseResources/out/resources-release.ap_
+Resolve mutations for :app:compileReleaseKotlin (Thread[included builds,5,main]) started.
+:app:compileReleaseKotlin (Thread[included builds,5,main]) started.
+
+> Task :app:compileReleaseKotlin
+Transforming kotlin-stdlib-1.9.24.jar (org.jetbrains.kotlin:kotlin-stdlib:1.9.24) with IdentityTransform
+Transforming core-1.44.0.aar (com.google.ar:core:1.44.0) with AarToClassTransform
+Transforming annotations-13.0.jar (org.jetbrains:annotations:13.0) with IdentityTransform
+Transforming annotation-1.3.0.jar (androidx.annotation:annotation:1.3.0) with IdentityTransform
+Transforming R.jar with ClasspathEntrySnapshotTransform
+Transforming kotlin-stdlib-1.9.24.jar with ClasspathEntrySnapshotTransform
+Transforming core-1.44.0-api.jar with ClasspathEntrySnapshotTransform
+Transforming annotations-13.0.jar with ClasspathEntrySnapshotTransform
+Transforming annotation-1.3.0.jar with ClasspathEntrySnapshotTransform
+Transforming android.jar with ClasspathEntrySnapshotTransform
+Transforming core-lambda-stubs.jar with ClasspathEntrySnapshotTransform
+Caching disabled for task ':app:compileReleaseKotlin' because:
+  Build cache is disabled
+Task ':app:compileReleaseKotlin' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':app:compileReleaseKotlin'.
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/java', not found
+Kotlin source files: /home/runner/work/Quet3D/Quet3D/app/src/main/java/vn/tdh/quet3d/ViewerActivity.kt, /home/runner/work/Quet3D/Quet3D/app/src/main/java/vn/tdh/quet3d/scan/Keyframe.kt, /home/runner/work/Quet3D/Quet3D/app/src/main/java/vn/tdh/quet3d/scan/TsdfVolume.kt, /home/runner/work/Quet3D/Quet3D/app/src/main/java/vn/tdh/quet3d/scan/ScanProcessor.kt, /home/runner/work/Quet3D/Quet3D/app/src/main/java/vn/tdh/quet3d/ScanActivity.kt, /home/runner/work/Quet3D/Quet3D/app/src/main/java/vn/tdh/quet3d/mesh/Mesh.kt, /home/runner/work/Quet3D/Quet3D/app/src/main/java/vn/tdh/quet3d/mesh/MarchingCubes.kt, /home/runner/work/Quet3D/Quet3D/app/src/main/java/vn/tdh/quet3d/mesh/MeshOps.kt, /home/runner/work/Quet3D/Quet3D/app/src/main/java/vn/tdh/quet3d/analysis/GeometryAnalyzer.kt, /home/runner/work/Quet3D/Quet3D/app/src/main/java/vn/tdh/quet3d/MainActivity.kt, /home/runner/work/Quet3D/Quet3D/app/src/main/java/vn/tdh/quet3d/gl/GlUtil.kt, /home/runner/work/Quet3D/Quet3D/app/src/main/java/vn/tdh/quet3d/export/Exporters.kt
+Java source files: 
+Script source files: 
+Script file extensions: 
+Using Kotlin/JVM incremental compilation
+[KOTLIN] Kotlin compilation 'jdkHome' argument: null
+i: starting the daemon as: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java -cp /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-compiler-embeddable/1.9.24/78dab849090e6c5e2eadb6e59a11cdc28fb67a08/kotlin-compiler-embeddable-1.9.24.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/1.9.24/9928532f12c66ad816a625b3f9984f8368ca6d2b/kotlin-stdlib-1.9.24.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-script-runtime/1.9.24/96771497da90fbc5af1c90fce148db2595a62502/kotlin-script-runtime-1.9.24.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-reflect/1.6.10/1cbe9c92c12a94eea200d23c2bbaedaf3daf5132/kotlin-reflect-1.6.10.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-daemon-embeddable/1.9.24/86685b9c5e8d170925bd9ddbdc263374a6a73281/kotlin-daemon-embeddable-1.9.24.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.intellij.deps/trove4j/1.0.20200330/3afb14d5f9ceb459d724e907a21145e8ff394f02/trove4j-1.0.20200330.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/13.0/919f0dfe192fb4e063e7dacadee7f8bb9a2672a9/annotations-13.0.jar -Djava.awt.headless=true -D$java.rmi.server.hostname=127.0.0.1 -Xmx3g -Dkotlin.environment.keepalive -ea --add-exports java.base/sun.nio.ch=ALL-UNNAMED org.jetbrains.kotlin.daemon.KotlinCompileDaemon --daemon-runFilesPath /home/runner/.kotlin/daemon --daemon-autoshutdownIdleSeconds=7200 --daemon-compilerClasspath /home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-compiler-embeddable/1.9.24/78dab849090e6c5e2eadb6e59a11cdc28fb67a08/kotlin-compiler-embeddable-1.9.24.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/1.9.24/9928532f12c66ad816a625b3f9984f8368ca6d2b/kotlin-stdlib-1.9.24.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-script-runtime/1.9.24/96771497da90fbc5af1c90fce148db2595a62502/kotlin-script-runtime-1.9.24.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-reflect/1.6.10/1cbe9c92c12a94eea200d23c2bbaedaf3daf5132/kotlin-reflect-1.6.10.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-daemon-embeddable/1.9.24/86685b9c5e8d170925bd9ddbdc263374a6a73281/kotlin-daemon-embeddable-1.9.24.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains.intellij.deps/trove4j/1.0.20200330/3afb14d5f9ceb459d724e907a21145e8ff394f02/trove4j-1.0.20200330.jar:/home/runner/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/13.0/919f0dfe192fb4e063e7dacadee7f8bb9a2672a9/annotations-13.0.jar
+i: Received the message signalling that the daemon is ready
+i: new daemon started, trying to find it
+i: found daemon on port 17922 (35 ms old), trying to connect
+i: connected to the daemon
+Options for KOTLIN DAEMON: IncrementalCompilationOptions(super=CompilationOptions(compilerMode=INCREMENTAL_COMPILER, targetPlatform=JVM, reportCategories=[0, 3], reportSeverity=2, requestedCompilationResults=[0], kotlinScriptExtensions=[]), areFileChangesKnown=false, modifiedFiles=null, deletedFiles=null, classpathChanges=NotAvailableForNonIncrementalRun, workingDir=/home/runner/work/Quet3D/Quet3D/app/build/kotlin/compileReleaseKotlin/cacheable, multiModuleICSettings=MultiModuleICSettings(buildHistoryFile=/home/runner/work/Quet3D/Quet3D/app/build/kotlin/compileReleaseKotlin/local-state/build-history.bin, useModuleDetection=true), usePreciseJavaTracking=true, outputFiles=[/home/runner/work/Quet3D/Quet3D/app/build/tmp/kotlin-classes/release, /home/runner/work/Quet3D/Quet3D/app/build/kotlin/compileReleaseKotlin/cacheable, /home/runner/work/Quet3D/Quet3D/app/build/kotlin/compileReleaseKotlin/local-state])
+w: file:///home/runner/work/Quet3D/Quet3D/app/src/main/java/vn/tdh/quet3d/ScanActivity.kt:214:51 'getter for defaultDisplay: Display!' is deprecated. Deprecated in Java
+w: file:///home/runner/work/Quet3D/Quet3D/app/src/main/java/vn/tdh/quet3d/analysis/GeometryAnalyzer.kt:75:68 Parameter 'pmin' is never used
+w: file:///home/runner/work/Quet3D/Quet3D/app/src/main/java/vn/tdh/quet3d/analysis/GeometryAnalyzer.kt:75:85 Parameter 'pmax' is never used
+w: file:///home/runner/work/Quet3D/Quet3D/app/src/main/java/vn/tdh/quet3d/mesh/MarchingCubes.kt:30:13 Variable 'voxelCount' is never used
+w: file:///home/runner/work/Quet3D/Quet3D/app/src/main/java/vn/tdh/quet3d/mesh/MeshOps.kt:13:147 Variable 'threshold' is never used
+Resolve mutations for :app:compileReleaseJavaWithJavac (Thread[included builds,5,main]) started.
+:app:compileReleaseJavaWithJavac (Thread[included builds,5,main]) started.
+
+> Task :app:compileReleaseJavaWithJavac NO-SOURCE
+Skipping task ':app:compileReleaseJavaWithJavac' as it has no source files and no previous output files.
+Resolve mutations for :app:bundleReleaseClassesToRuntimeJar (Thread[Execution worker,5,main]) started.
+:app:bundleReleaseClassesToRuntimeJar (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :app:bundleReleaseClassesToCompileJar (Thread[included builds,5,main]) started.
+:app:bundleReleaseClassesToCompileJar (Thread[included builds,5,main]) started.
+Resolve mutations for :app:processReleaseJavaRes (Thread[Execution worker,5,main]) started.
+:app:processReleaseJavaRes (Thread[Execution worker,5,main]) started.
+
+> Task :app:bundleReleaseClassesToRuntimeJar
+Caching disabled for task ':app:bundleReleaseClassesToRuntimeJar' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:bundleReleaseClassesToRuntimeJar' is not up-to-date because:
+  No history is available.
+
+> Task :app:bundleReleaseClassesToCompileJar
+Caching disabled for task ':app:bundleReleaseClassesToCompileJar' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:bundleReleaseClassesToCompileJar' is not up-to-date because:
+  No history is available.
+file or directory '/home/runner/work/Quet3D/Quet3D/app/build/intermediates/javac/release/compileReleaseJavaWithJavac/classes', not found
+
+> Task :app:processReleaseJavaRes
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/resources', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/resources', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/resources', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/resources', not found
+Caching disabled for task ':app:processReleaseJavaRes' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:processReleaseJavaRes' is not up-to-date because:
+  No history is available.
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/resources', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/resources', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/main/resources', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/release/resources', not found
+work action resolve classes.jar (project :app) (Thread[Execution worker,5,main]) started.
+work action resolve out (project :app) (Thread[Execution worker,5,main]) started.
+work action resolve classes.jar (project :app) (Thread[Execution worker,5,main]) started.
+Resolve mutations for :app:compileReleaseUnitTestKotlin (Thread[Execution worker,5,main]) started.
+:app:compileReleaseUnitTestKotlin (Thread[Execution worker,5,main]) started.
+
+> Task :app:compileReleaseUnitTestKotlin
+Transforming junit-4.13.2.jar (junit:junit:4.13.2) with IdentityTransform
+Transforming json-20240303.jar (org.json:json:20240303) with IdentityTransform
+Transforming hamcrest-core-1.3.jar (org.hamcrest:hamcrest-core:1.3) with IdentityTransform
+Transforming R.jar with ClasspathEntrySnapshotTransform
+Transforming classes.jar with ClasspathEntrySnapshotTransform
+Transforming kotlin-stdlib-1.9.24.jar with ClasspathEntrySnapshotTransform
+Transforming core-1.44.0-api.jar with ClasspathEntrySnapshotTransform
+Transforming junit-4.13.2.jar with ClasspathEntrySnapshotTransform
+Caching disabled for ClasspathEntrySnapshotTransform: /home/runner/work/Quet3D/Quet3D/app/build/intermediates/compile_app_classes_jar/release/bundleReleaseClassesToCompileJar/classes.jar because:
+  Build cache is disabled
+Transforming json-20240303.jar with ClasspathEntrySnapshotTransform
+Transforming hamcrest-core-1.3.jar with ClasspathEntrySnapshotTransform
+Transforming annotations-13.0.jar with ClasspathEntrySnapshotTransform
+Transforming annotation-1.3.0.jar with ClasspathEntrySnapshotTransform
+Transforming android.jar with ClasspathEntrySnapshotTransform
+Transforming core-lambda-stubs.jar with ClasspathEntrySnapshotTransform
+Caching disabled for task ':app:compileReleaseUnitTestKotlin' because:
+  Build cache is disabled
+Task ':app:compileReleaseUnitTestKotlin' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':app:compileReleaseUnitTestKotlin'.
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/releaseUnitTest/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/releaseUnitTest/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/releaseUnitTest/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/releaseUnitTest/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/releaseUnitTest/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/kotlin', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/java', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/java', not found
+Kotlin source files: /home/runner/work/Quet3D/Quet3D/app/src/test/java/vn/tdh/quet3d/PipelineTest.kt
+Java source files: 
+Script source files: 
+Script file extensions: 
+Using Kotlin/JVM incremental compilation
+[KOTLIN] Kotlin compilation 'jdkHome' argument: null
+i: found daemon on port 17922 (18369 ms old), trying to connect
+i: connected to the daemon
+Options for KOTLIN DAEMON: IncrementalCompilationOptions(super=CompilationOptions(compilerMode=INCREMENTAL_COMPILER, targetPlatform=JVM, reportCategories=[0, 3], reportSeverity=2, requestedCompilationResults=[0], kotlinScriptExtensions=[]), areFileChangesKnown=false, modifiedFiles=null, deletedFiles=null, classpathChanges=NotAvailableForNonIncrementalRun, workingDir=/home/runner/work/Quet3D/Quet3D/app/build/kotlin/compileReleaseUnitTestKotlin/cacheable, multiModuleICSettings=MultiModuleICSettings(buildHistoryFile=/home/runner/work/Quet3D/Quet3D/app/build/kotlin/compileReleaseUnitTestKotlin/local-state/build-history.bin, useModuleDetection=true), usePreciseJavaTracking=true, outputFiles=[/home/runner/work/Quet3D/Quet3D/app/build/tmp/kotlin-classes/releaseUnitTest, /home/runner/work/Quet3D/Quet3D/app/build/kotlin/compileReleaseUnitTestKotlin/cacheable, /home/runner/work/Quet3D/Quet3D/app/build/kotlin/compileReleaseUnitTestKotlin/local-state])
+Resolve mutations for :app:compileReleaseUnitTestJavaWithJavac (Thread[Execution worker Thread 3,5,main]) started.
+:app:compileReleaseUnitTestJavaWithJavac (Thread[Execution worker,5,main]) started.
+
+> Task :app:compileReleaseUnitTestJavaWithJavac NO-SOURCE
+Skipping task ':app:compileReleaseUnitTestJavaWithJavac' as it has no source files and no previous output files.
+Resolve mutations for :app:processReleaseUnitTestJavaRes (Thread[Execution worker Thread 3,5,main]) started.
+:app:processReleaseUnitTestJavaRes (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:processReleaseUnitTestJavaRes
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/resources', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/resources', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/resources', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/resources', not found
+Caching disabled for task ':app:processReleaseUnitTestJavaRes' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:processReleaseUnitTestJavaRes' is not up-to-date because:
+  No history is available.
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/resources', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/resources', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/test/resources', not found
+file or directory '/home/runner/work/Quet3D/Quet3D/app/src/testRelease/resources', not found
+Resolve mutations for :app:testReleaseUnitTest (Thread[Execution worker Thread 3,5,main]) started.
+:app:testReleaseUnitTest (Thread[Execution worker Thread 3,5,main]) started.
+Gradle Test Executor 1 started executing tests.
+
+> Task :app:testReleaseUnitTest
+Transforming junit-4.13.2.jar (junit:junit:4.13.2) with IdentityTransform
+Transforming json-20240303.jar (org.json:json:20240303) with IdentityTransform
+Transforming kotlin-stdlib-1.9.24.jar (org.jetbrains.kotlin:kotlin-stdlib:1.9.24) with IdentityTransform
+Transforming core-1.44.0.aar (com.google.ar:core:1.44.0) with AarToClassTransform
+Transforming hamcrest-core-1.3.jar (org.hamcrest:hamcrest-core:1.3) with IdentityTransform
+Transforming annotations-13.0.jar (org.jetbrains:annotations:13.0) with IdentityTransform
+Transforming annotation-1.3.0.jar (androidx.annotation:annotation:1.3.0) with IdentityTransform
+Transforming junit-4.13.2.jar (junit:junit:4.13.2) with IdentityTransform
+Transforming json-20240303.jar (org.json:json:20240303) with IdentityTransform
+Transforming kotlin-stdlib-1.9.24.jar (org.jetbrains.kotlin:kotlin-stdlib:1.9.24) with IdentityTransform
+Transforming core-1.44.0.aar (com.google.ar:core:1.44.0) with ExtractAarTransform
+Transforming core-1.44.0.aar (com.google.ar:core:1.44.0) with AarTransform
+Transforming hamcrest-core-1.3.jar (org.hamcrest:hamcrest-core:1.3) with IdentityTransform
+Transforming annotations-13.0.jar (org.jetbrains:annotations:13.0) with IdentityTransform
+Transforming annotation-1.3.0.jar (androidx.annotation:annotation:1.3.0) with IdentityTransform
+Transforming android.jar with MockableJarTransform
+Transforming android.jar with MockableJarTransform
+Caching disabled for task ':app:testReleaseUnitTest' because:
+  Build cache is disabled
+Task ':app:testReleaseUnitTest' is not up-to-date because:
+  No history is available.
+Transforming android.jar with MockableJarTransform
+Transforming android.jar with MockableJarTransform
+file or directory '/home/runner/work/Quet3D/Quet3D/app/build/intermediates/javac/releaseUnitTest/compileReleaseUnitTestJavaWithJavac/classes', not found
+Starting process 'Gradle Test Executor 1'. Working directory: /home/runner/work/Quet3D/Quet3D/app Command: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java -Djava.awt.headless=true -Djava.library.path=/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib:/home/runner/work/Quet3D/Quet3D/app/src/testRelease/jniLibs:/home/runner/work/Quet3D/Quet3D/app/src/test/jniLibs -Dorg.gradle.internal.worker.tmpdir=/home/runner/work/Quet3D/Quet3D/app/build/tmp/testReleaseUnitTest/work -Dorg.gradle.native=false @/home/runner/.gradle/.tmp/gradle-worker-classpath1116853211865882450txt -Xmx512m -Dfile.encoding=UTF-8 -Duser.country -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 1'
+Successfully started process 'Gradle Test Executor 1'
+
+vn.tdh.quet3d.PipelineTest > plate_with_hole_detected STANDARD_OUT
+    Tấm 80×80×10 lỗ Ø20 → OBB 80.0 × 80.0 × 10.2
+      lỗ/trụ: Ø19.99 type=hole tâm=(-0.0,-0.0,0.0) trục=(0.00,-0.00,-1.00) rms=0.003
+
+vn.tdh.quet3d.PipelineTest > meshops_clean_smooth_decimate STANDARD_OUT
+    Tam giác: gốc 120424 → bỏ vụn 119752 → cắt đáy 93417 → làm mịn 93417 → giảm 2392
+    Cao gốc 40.00 mm (thật 40); sau cắt đáy 38.91; sau làm mịn 38.92
+
+vn.tdh.quet3d.PipelineTest > depth_fusion_sphere STANDARD_OUT
+    Cầu R=40 mm, 48 khung giả lập, voxel 1.25 mm → 107908 tam giác
+    Sai số bán kính: trung bình 0.331 mm, lớn nhất 1.595 mm
+    OBB 81.2 × 81.1 × 80.9 (thật 80×80×80)
+
+vn.tdh.quet3d.PipelineTest > box_dimensions_volume_planes STANDARD_OUT
+    Hộp thật 60×40×20 mm → OBB 60.29 × 40.34 × 20.31 mm, tam giác 115248
+    Thể tích thật 48000 mm³ → 47954
+    Số mặt phẳng tìm được: 6
+      mặt n=(0.00,0.00,-1.00) d=10.00 diện tích 2478 [parallel:1, perpendicular:2, perpendicular:3, perpendicular:4, perpendicular:5]
+      mặt n=(0.00,0.00,-1.00) d=-10.00 diện tích 2478 [perpendicular:2, perpendicular:3, perpendicular:4, perpendicular:5]
+      mặt n=(0.00,-1.00,0.00) d=-20.00 diện tích 1309 [parallel:3, perpendicular:4, perpendicular:5]
+      mặt n=(0.00,-1.00,0.00) d=20.00 diện tích 1309 [perpendicular:4, perpendicular:5]
+      mặt n=(-1.00,0.00,0.00) d=30.00 diện tích 866 [parallel:5]
+      mặt n=(-1.00,0.00,0.00) d=-30.00 diện tích 866 []
+
+vn.tdh.quet3d.PipelineTest > exporters_formats STANDARD_OUT
+    STL 1302484 byte (mong đợi 1302484), OBJ 26048 mặt, STEP 26048 FACE / 26048 tam giác, DXF 181782 ký tự, 9 lát cắt
+    STL chiều Z: 20.00 mm (thật 20)
+
+Gradle Test Executor 1 finished executing tests.
+
+> Task :app:testReleaseUnitTest
+Finished generating test XML results (0.009 secs) into: /home/runner/work/Quet3D/Quet3D/app/build/test-results/testReleaseUnitTest
+Generating HTML test report...
+Finished generating test html results (0.017 secs) into: /home/runner/work/Quet3D/Quet3D/app/build/reports/tests/testReleaseUnitTest
+AAPT2 aapt2-8.5.2-11315950-linux Daemon #0: shutdown
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1797327251256.json
+
+BUILD SUCCESSFUL in 41s
+24 actionable tasks: 24 executed

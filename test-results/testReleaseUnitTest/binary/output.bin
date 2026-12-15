@@ -1,0 +1,18 @@
+8Tấm 80×80×10 lỗ Ø20 → OBB 80.0 × 80.0 × 10.2
+Y  lỗ/trụ: Ø19.99 type=hole tâm=(-0.0,-0.0,0.0) trục=(0.00,-0.00,-1.00) rms=0.003
+iTam giác: gốc 120424 → bỏ vụn 119752 → cắt đáy 93417 → làm mịn 93417 → giảm 2392
+LCao gốc 40.00 mm (thật 40); sau cắt đáy 38.91; sau làm mịn 38.92
+HCầu R=40 mm, 48 khung giả lập, voxel 1.25 mm → 107908 tam giác
+ASai số bán kính: trung bình 0.331 mm, lớn nhất 1.595 mm
+-OBB 81.2 × 81.1 × 80.9 (thật 80×80×80)
+PHộp thật 60×40×20 mm → OBB 60.29 × 40.34 × 20.31 mm, tam giác 115248
+(Thể tích thật 48000 mm³ → 47954
+$Số mặt phẳng tìm được: 6
+�  mặt n=(0.00,0.00,-1.00) d=10.00 diện tích 2478 [parallel:1, perpendicular:2, perpendicular:3, perpendicular:4, perpendicular:5]
+|  mặt n=(0.00,0.00,-1.00) d=-10.00 diện tích 2478 [perpendicular:2, perpendicular:3, perpendicular:4, perpendicular:5]
+f  mặt n=(0.00,-1.00,0.00) d=-20.00 diện tích 1309 [parallel:3, perpendicular:4, perpendicular:5]
+Y  mặt n=(0.00,-1.00,0.00) d=20.00 diện tích 1309 [perpendicular:4, perpendicular:5]
+B  mặt n=(-1.00,0.00,0.00) d=30.00 diện tích 866 [parallel:5]
+9  mặt n=(-1.00,0.00,0.00) d=-30.00 diện tích 866 []
+~STL 1302484 byte (mong đợi 1302484), OBJ 26048 mặt, STEP 26048 FACE / 26048 tam giác, DXF 181782 ký tự, 9 lát cắt
+$STL chiều Z: 20.00 mm (thật 20)
